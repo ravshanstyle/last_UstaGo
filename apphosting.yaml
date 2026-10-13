@@ -1,0 +1,27 @@
+# Settings for Firebase App Hosting
+# https://firebase.google.com/docs/app-hosting/configure
+
+runConfig:
+  minInstances: 0
+  maxInstances: 1
+  concurrency: 80
+  cpu: 1
+  memoryMiB: 1024
+
+env:
+  - variable: NEXT_PUBLIC_SUPABASE_URL
+    value: https://zuveocdulxoxbhttfhyh.supabase.co
+    availability:
+      - BUILD
+      - RUNTIME
+
+  - variable: NEXT_PUBLIC_SUPABASE_ANON_KEY
+    value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp1dmVvY2R1bHhveGJodHRmaHloIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODkyOTgxNDEsImV4cCI6MjEwNDg3NDE0MX0.XDdSePcqA1NxAuVLtb3VTwQdZwsMkjYVyyL5tehQB4U
+    availability:
+      - BUILD
+      - RUNTIME
+
+  - variable: SUPABASE_SERVICE_ROLE_KEY
+    value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp1dmVvY2R1bHhveGJodHRmaHloIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc4OTI5ODE0MSwiZXhwIjoyMTA0ODc0MTQxfQ.IreLj6NXtsqex9df3axeQwpBruV3uwbJO8toPo-3dbM
+    availability:
+      - RUNTIME
